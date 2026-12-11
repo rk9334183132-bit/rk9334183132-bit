@@ -98,3 +98,20 @@ I spend most of my time in **C++**, sharpening problem-solving through Data Stru
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C3A9E,50:0E3A5C,100:0D1117&height=110&section=footer" width="100%" alt="" />
+
+## LeetCode Profile
+
+<div align="center">
+
+  <a href="https://leetcode.com/u/Rakesh_kumar3132/">
+    <img src="https://img.shields.io/badge/LeetCode-Rakesh%20Kumar-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
+  </a>
+
+  <br/><br/>
+
+  <a href="https://leetcode.com/u/Rakesh_kumar3132/">
+    <img src="https://leetcard.jacoblin.cool/Rakesh_kumar3132?theme=dark&font=Baloo&ext=heatmap" width="65%" alt="LeetCode Statistics" />
+  </a>
+
+</div>
+
