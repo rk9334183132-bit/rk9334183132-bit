@@ -98,20 +98,24 @@ I spend most of my time in **C++**, sharpening problem-solving through Data Stru
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C3A9E,50:0E3A5C,100:0D1117&height=110&section=footer" width="100%" alt="" />
-
-## LeetCode Profile
+## LeetCode
 
 <div align="center">
 
-  <a href="https://leetcode.com/u/Rakesh_kumar3132/">
-    <img src="https://img.shields.io/badge/LeetCode-Rakesh%20Kumar-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode Profile" />
-  </a>
+<a href="https://leetcode.com/u/Rakesh_kumar3132/">
+  <img src="https://img.shields.io/badge/LeetCode-Rakesh__kumar3132-FFA116?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=0D1117" alt="LeetCode profile: Rakesh_kumar3132" />
+</a>
+<img src="https://img.shields.io/badge/Primary%20Language-C%2B%2B-22D3EE?style=for-the-badge&logo=cplusplus&logoColor=22D3EE&labelColor=0D1117" alt="Primary language: C++" />
 
-  <br/><br/>
+<br/><br/>
 
-  <a href="https://leetcode.com/u/Rakesh_kumar3132/">
-    <img src="https://leetcard.jacoblin.cool/Rakesh_kumar3132?theme=dark&font=Baloo&ext=heatmap" width="65%" alt="LeetCode Statistics" />
-  </a>
+<a href="https://leetcode.com/u/Rakesh_kumar3132/">
+  <img src="https://leetcard.jacoblin.cool/Rakesh_kumar3132?theme=dark&font=Fira_Code&ext=heatmap&border=0&radius=12&colors=0D1117,161B22,E6EDF3,8B949E,22D3EE,2DD4BF,58A6FF,A78BFA" width="70%" alt="LeetCode stats and submission heatmap for Rakesh_kumar3132" />
+</a>
+
+<br/>
+
+<sub><em>Consistent practice, one problem at a time.</em></sub>
 
 </div>
 
